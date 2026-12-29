@@ -136,4 +136,7 @@ dependencies {
     androidTestImplementation(libs.mockk.android)
     androidTestImplementation(libs.turbine)
     androidTestImplementation(libs.truth)
+
+    implementation(libs.converter.jaxb)
+    implementation(libs.xmlutil.serialization)
 }
